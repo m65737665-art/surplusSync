@@ -1,5 +1,5 @@
 # SurplusSync — Food Redistribution Platform
-### Final Year Project — LAMP Stack Architecture (Linux, Apache, MySQL, PHP)
+### LAMP Stack Architecture (Linux, Apache, MySQL, PHP)
 
 > **"Connecting surplus food with those who need it most."**  
 > A full-stack web redistribution platform linking commercial food donors (restaurants, caterers, bakeries) with community shelters, NGOs, and volunteer couriers to eliminate food waste and urban hunger.
